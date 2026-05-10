@@ -1,0 +1,136 @@
+.articles-page {
+  display: grid;
+  gap: 1.4rem;
+  background: var(--page-bg);
+}
+
+/* INTRO */
+.articles-intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.06), rgba(255, 255, 255, 1));
+
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.articles-intro h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 0.98;
+  color: var(--text);
+}
+
+/* STATES */
+.state-card {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.empty-state {
+  display: grid;
+  gap: 0.35rem;
+  place-items: start;
+  color: var(--text-light);
+}
+
+/* GRID */
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* ARTICLE CARD */
+.article-card {
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow-sm);
+
+  transition: all 180ms ease;
+}
+
+.article-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(239, 68, 68, 0.25);
+  box-shadow: var(--shadow-sm);
+}
+
+/* HEADER */
+.article-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.article-header h2 {
+  margin: 0;
+  font-size: 1.45rem;
+  color: var(--text);
+}
+
+.article-date {
+  color: var(--text-light);
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+/* CONTENT */
+.article-content {
+  margin: 0;
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+/* ACTIONS */
+.article-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* DANGER BUTTON (RED THEMED) */
+.danger-button {
+  color: #b91c1c;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+
+  font-weight: 600;
+  border-radius: 0.9rem;
+  padding: 0.75rem 1rem;
+
+  transition: all 160ms ease;
+}
+
+.danger-button:hover {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(239, 68, 68, 0.4);
+  transform: translateY(-1px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .articles-intro {
+    align-items: start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,69 @@
+<footer class="smart-footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h4 class="footer-title">Contact Information</h4>
+      <div class="contact-info">
+        <p class="contact-item">
+          <span class="contact-label">Name:</span>
+          <span class="contact-value">{{ name }}</span>
+        </p>
+        <p class="contact-item">
+          <span class="contact-label">Address:</span>
+          <span class="contact-value">{{ address }}</span>
+        </p>
+        <p class="contact-item">
+          <span class="contact-label">Phone:</span>
+          <a [href]="'tel:' + phone" class="contact-link">{{ phone }}</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-section">
+      <h4 class="footer-title">Quick Links</h4>
+      <nav class="footer-nav">
+        <a routerLink="/home" class="footer-link">Home</a>
+        <a routerLink="/articles" class="footer-link">Articles</a>
+      </nav>
+    </div>
+    <div class="footer-section">
+      <h4 class="footer-title">Newsletter</h4>
+      <p class="footer-text">Subscribe to get the latest articles delivered to your inbox.</p>
+      <form class="newsletter-form" (ngSubmit)="subscribeNewsletter()">
+        <div class="newsletter-input-wrapper">
+          <input
+            type="email"
+            class="newsletter-input"
+            [class.input-error]="!isEmailValid() && email() !== ''"
+            placeholder="Enter your email"
+            [ngModel]="email()"
+            (ngModelChange)="email.set($event)"
+            name="email"
+            [disabled]="isSubscribing()"
+            aria-label="Email address for newsletter"
+          />
+          <button
+            type="submit"
+            class="btn btn-primary newsletter-btn"
+            [disabled]="isSubmitDisabled()"
+            [attr.aria-busy]="isSubscribing()"
+          >
+            {{ isSubscribing() ? 'Subscribing...' : 'Subscribe' }}
+          </button>
+        </div>
+        @if (subscriptionMessage()) {
+          <div
+            class="subscription-message"
+            [class.success]="subscriptionMessage().includes('✓')"
+            [class.error]="!subscriptionMessage().includes('✓')"
+            role="status"
+            aria-live="polite"
+          >
+            {{ subscriptionMessage() }}
+          </div>
+        }
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">&copy; {{ currentYear }} Abdo's Blog App. All rights reserved.</p>
+  </div>
+</footer>

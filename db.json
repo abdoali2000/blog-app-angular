@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Nova Studio",
+      "email": "hello@novastudio.dev",
+      "password": "Nova@2026"
+    },
+    {
+      "id": "user-2",
+      "name": "Adel Hassan",
+      "email": "adel.hassan.dev@gmail.com",
+      "password": "Adel#2026"
+    },
+    {
+      "id": "user-3",
+      "name": "Maya El-Sayed",
+      "email": "maya.el-sayed@codeverse.io",
+      "password": "Maya@secure21"
+    },
+    {
+      "id": "user-4",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@devworks.net",
+      "password": "DBrooks!88"
+    },
+    {
+      "id": "user-5",
+      "name": "Amina Zaki",
+      "email": "amina.zaki@techpulse.org",
+      "password": "Amina#pass99"
+    }
+  ],
+  "articles": [
+    {
+      "id": "a1",
+      "title": "Designing Products That Feel Effortless",
+      "content": "A great product doesn't force users to think. It guides them naturally through clear structure, meaningful feedback, and predictable interactions. Simplicity is not about removing features — it's about removing friction.",
+      "authorId": "user-1",
+      "authorName": "Nova Studio",
+      "createdAt": "2026-03-22T09:00:00.000Z",
+      "updatedAt": "2026-03-22T09:00:00.000Z"
+    },
+    {
+      "id": "a2",
+      "title": "The Importance of Clean Architecture in Web Apps",
+      "content": "As applications grow, structure becomes more important than features. Separating concerns into services, modules, and reusable components keeps the codebase scalable and easier to maintain in the long run.",
+      "authorId": "user-2",
+      "authorName": "Adel Hassan",
+      "createdAt": "2026-03-25T12:30:00.000Z",
+      "updatedAt": "2026-03-25T12:30:00.000Z"
+    },
+    {
+      "id": "a3",
+      "title": "Modern JavaScript: What Actually Matters in 2026",
+      "content": "The JavaScript ecosystem evolves fast, but core fundamentals remain the same. Closures, async programming, and modular design are still the backbone of real-world applications, regardless of frameworks.",
+      "authorId": "user-3",
+      "authorName": "Maya El-Sayed",
+      "createdAt": "2026-03-28T15:10:00.000Z",
+      "updatedAt": "2026-03-28T15:10:00.000Z"
+    },
+    {
+      "id": "a4",
+      "title": "Building Scalable APIs Without Overengineering",
+      "content": "Good APIs are simple, predictable, and focused. Overengineering often leads to unnecessary complexity. The goal is not to build the most advanced API, but the most usable one.",
+      "authorId": "user-4",
+      "authorName": "Daniel Brooks",
+      "createdAt": "2026-04-02T08:45:00.000Z",
+      "updatedAt": "2026-04-02T08:45:00.000Z"
+    },
+    {
+      "id": "a5",
+      "title": "Reactive Programming in Angular: A Practical Mindset",
+      "content": "Reactive patterns help you think in streams of data instead of isolated events. In Angular, this mindset improves state handling and reduces unpredictable side effects in large applications.",
+      "authorId": "user-5",
+      "authorName": "Amina Zaki",
+      "createdAt": "2026-04-06T18:20:00.000Z",
+      "updatedAt": "2026-04-06T18:20:00.000Z"
+    },
+    {
+      "id": "a6",
+      "title": "Why UI Consistency Matters More Than Features",
+      "content": "Users rarely notice features first — they notice consistency. A consistent UI builds trust, reduces cognitive load, and makes the application feel more professional and polished.",
+      "authorId": "user-2",
+      "authorName": "Adel Hassan",
+      "createdAt": "2026-04-09T11:00:00.000Z",
+      "updatedAt": "2026-04-09T11:00:00.000Z"
+    },
+    {
+      "id": "a7",
+      "title": "Angular Blog Platform – System Overview",
+      "content": "This project demonstrates a full-featured blog system built with Angular. It includes authentication, protected routes, article management, and proper UI states like loading, empty, and error handling. The architecture follows a modular design with services and guards handling core logic.",
+      "authorId": "user-1",
+      "authorName": "Nova Studio",
+      "createdAt": "2026-04-12T10:30:00.000Z",
+      "updatedAt": "2026-04-12T10:30:00.000Z"
+    }
+  ]
+}
