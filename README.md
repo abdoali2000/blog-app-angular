@@ -61,7 +61,7 @@ Users are stored in localStorage after login
 Only article owners can modify/delete their content
 Non-authenticated users can only read articles
 Proper error handling is implemented for API failures
-
+ 
 🎯 Learning Goals
 
 This project was built to practice:
